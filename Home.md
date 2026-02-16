@@ -1,5 +1,5 @@
-#Plataforma de Trabajos de Grado Universitaria
-##Unibagué
+# Plataforma de Trabajos de Grado Universitaria
+## Unibagué
 
 ### El equipo está compuesto por:
 | Nombre | Código | Correo |
