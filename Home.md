@@ -1,0 +1,7 @@
+#Plataforma de Trabajos de Grado Universitaria
+##Unibagué
+
+### El equipo está compuesto por:
+| Nombre | Código | Correo |
+| --- | --- | --- |
+| Armando López | 2220241015 | Armando.Lopez@estudiantesunibague.edu.co |
